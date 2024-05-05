@@ -1,0 +1,8 @@
+Welcome to the vivaxGEN NGS-Pipeline wiki!
+==========================================
+
+The  main documentation of the pipeline can be fond at its `ReadTheDos <https://vivaxgen-ngs-pipeline.readthedocs.org>`_.
+
+This wiki contains additional, specific information not in the main documentation.
+
+
